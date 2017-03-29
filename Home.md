@@ -10,7 +10,7 @@ Table of Contents
   <summary><strong>Show/Hide</strong></summary>
   &nbsp;
   <ol>
-    <li>Data Types</li>
+    <a href="Data-Types"><li>Data Types</li></a>
     <li>Names Manipulation</li>
     <ol>
       <li>Namespace and identifier visibility</li>
