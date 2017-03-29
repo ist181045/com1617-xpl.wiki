@@ -1,0 +1,5 @@
+The language is weakly typed (some implicit conversions are made). There are 4 data types, all compatible with the [C language](https://en.wikipedia.org/wiki/C_\(programming_language\)), and are always aligned to 32 bits in memory:
+
+- Numeric types: **integers**, in [2's complement](https://en.wikipedia.org/wiki/Two%27s_complement), take up 4 bytes; **reals**, in [floating point](https://en.wikipedia.org/wiki/Floating_point), take up 8 bytes ([IEEE 754](https://en.wikipedia.org/wiki/IEEE_floating_point)).
+- **Strings** are unidimensional arrays of characters ending with the [ASCII](https://en.wikipedia.org/wiki/ASCII) NULL character (**\x00**, **\0**). String variables and literals can only be used in assignments, prints, or as function arguments or return values.
+- **Pointers** represent objects' addresses, taking up 4 bytes. Pointer arithmetic is allowed, as well as accessing the value the pointer points to.
