@@ -1,7 +1,7 @@
 XPL Reference Manual
 ====================
 
-**XPL** is an imperative language and is intuitively presented in this manual. The language's basic characteristics are presented, such as [data types](Data-Types), [names manipulation](Names-Manipulation), [lexical conventions][3], [structure/syntax][4], [function specification][5], [instruction semantics][6], [expression semantics][7], and, finally, [a few examples][8].
+**XPL** is an imperative language and is intuitively presented in this manual. The language's basic characteristics are presented, such as [data types](Data-Types), [names manipulation](Names-Manipulation), [lexical conventions](#), [structure/syntax](#), [function specification](#), [instruction semantics](#), [expression semantics](#), and, finally, [a few examples](#).
 
 Table of Contents
 -----------------
