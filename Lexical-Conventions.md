@@ -31,9 +31,9 @@ The `xpl` identifier, not being a reserved word, designates the [main function](
 Types
 -----
 
-The following lexical elements designate types in declarations (see [grammar](Grammar)): `int` (integer), `real` (real), `string` (string).
+The following lexical elements designate types in declarations (see [syntax](Syntax)): `int` (integer), `real` (real), `string` (string).
 
-The types that correspond to pointers wrapped around by `[` and `]` (see [grammar](Grammar)).
+The types that correspond to pointers wrapped around by `[` and `]` (see [syntax](Syntax)).
 
 Expression operators
 --------------------
