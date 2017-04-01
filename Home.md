@@ -33,7 +33,7 @@ Table of Contents
         <li>Pointers</li>
       </ol>
     </ol>
-    <li>Grammar</li>
+    <li>Syntax</li>
     <ol>
       <li>Types, identifiers, literals, and expression definitions</li>
       <li>Left-values</li>
