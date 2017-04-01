@@ -26,7 +26,7 @@ The following words are reserved and do not constitute identifiers (should be wr
 - Iteration: while, sweep
 - Other control statements: next, stop, return
 
-The `xpl` identifier, although not a reserved word, designates the [main function](Functions#Main-function-and-program-execution).
+The `xpl` identifier, not being a reserved word, designates the [main function](Functions#Main-function-and-program-execution).
 
 Types
 -----
