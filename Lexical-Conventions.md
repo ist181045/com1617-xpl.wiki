@@ -75,7 +75,11 @@ Examples: `3.14`, `1E3` = 1000 (integer represented in floating point), `12.34e-
 
 ### Strings
 
-\**Coming Soon*\*
+Strings are delimited by double quotation marks (`"`) and can contain any characters, except for the ASCII NULL (**0x00**, \0). Comment delimiters in strings have no meaning. If a string literal is written with a `\0`, then the string ends at that position. Example: `"ab\0cd"` is the same as `"ab"`.
+
+It is possible to designate characters by special sequences (starting with `\`), specially useful when no direct graphical representation exists. The special sequences are made up of the characters ASCII LF, CR and HT (`\n`, `\r` and `\t`, respectively), double quote (`\"`), backward slash (`\\`), or any other characters specified through the use of 1 or 2 hexadecimal digits (e.g. `\0a` or just `\a` if the following character does not represent and a hexadecimal digit). Example: `"xy\0az"` has the same meaning as `"xy\az"` and `xy\nz`.
+
+Distinct lexical elements that represent two or more consecutive character strings are represented in the language as a single string which is the result of their concatenation. Example: `"ab"˽"cd"` is the same as `"abcd"`.
 
 ### Pointers
 
