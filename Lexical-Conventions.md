@@ -12,7 +12,7 @@ There are two types of comments, the two of which also function as separating el
 
 - **explicative** -- start with `//` and end at the end of the line, and;
 - **operational** -- start with `/*` and end with `*/`, which can be nested.
-If the beginning sequences are a part of a string literal, they don't start a comment (see [string](#Strings) definition).
+If the beginning sequences are a part of a string literal, they don't start a comment (see [string](#strings) definition).
 
 Keywords
 --------
