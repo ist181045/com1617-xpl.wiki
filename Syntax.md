@@ -18,7 +18,7 @@ The language's syntax is summarized below. The following considerations were mad
 |           _expressions_ | _expression_ ⟨ **,** _expression_ ⟩                                                                                     |
 
 
-Types, identifiers, literals, and expressions definitions
+Types, identifiers, literals, and expression definitions
 ---------------------------------------------------------
 
 Some definitions have been left out of the syntax: [data types](Data-Types), *identifier* (see [identifiers](Expressions#identifiers)), *literal* (see [literals](Lexical-Conventions#literals)), expressions (see [expressions](Expressions)).
