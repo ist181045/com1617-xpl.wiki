@@ -1,7 +1,7 @@
 Names ([identifiers](Expressions#identifiers)) are variables and functions. In the following items, the term *entity* is used to designate them indiscriminately, doing so specifically when the descritption is valid for a subset.
 
 
-Namespace and identifier visibility
+Namespace and identifier scope
 -----------------------------------
 
 The global namespace is unique, meaning that a name to designate an entity in a given context can not be used to designate others (even if they're of a different nature).
