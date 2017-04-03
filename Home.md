@@ -53,7 +53,7 @@ Table of Contents
       <ul>
         <li><a href="Lexical-Conventions#integers">3.8.1 Integers</a></li>
         <li>
-          <a href="Lexical-Conventions#">
+          <a href="Lexical-Conventions#floating-point-reals">
             3.8.2 Floating point reals
           </a>
         </li>
@@ -71,7 +71,7 @@ Table of Contents
       <li><a href="Syntax#left-values">4.2 Left-values</a></li>
       <li><a href="Syntax#files">4.3 Files</a></li>
       <li>
-        <a href="Syntax#variables-declarations">
+        <a href="Syntax#variable-declarations">
           4.4 Variable declarations
         </a>
       </li>
@@ -123,7 +123,7 @@ Table of Contents
         </a>
       </li>
       <li>
-        <a href="Statements#expresions-as-statements-and-printing-operations">
+        <a href="Statements#expressions-as-statements-and-printing-operations">
           6.8 Expressions as statements and printing operations
         </a>
       </li>
