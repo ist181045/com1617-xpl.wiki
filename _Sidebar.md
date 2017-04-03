@@ -1,4 +1,6 @@
-### Contents
+Contents
+--------
+
 - [1 Data Types](Data-Types)
 - [2 Names Manipulation](Names-Manipulation)
   - [2.1 Namespace and identifier scope](Names-Manipulation#namespace-and-identifier-scope)
