@@ -20,7 +20,7 @@ when explicitly indicated otherwise). Like C, boolean values are `0` (zero)
 |       equality | **== !=**     | Left            | Integers, reals, pointers | C        |
 |  logical *not* | **~**         | Non associative | Integers                  | C        |
 |  logical *and* | **&**         | Left            | Integers                  | C        |
-|   logical *or* | **|**         | Left            | Integers                  | C        |
+|   logical *or* | **\|**        | Left            | Integers                  | C        |
 |     assignment | **=**         | Right           | All types                 |          |
 
 Primitive expressions
