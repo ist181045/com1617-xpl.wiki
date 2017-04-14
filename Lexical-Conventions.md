@@ -21,10 +21,10 @@ The following words are reserved and do not constitute identifiers (should be wr
 
 - Literals: `int`, `real`, `string`, `null`
 - Function: `procedure` (see [functions](Functions))
-- Scope: public, use
-- Conditional: if, elsif, else
-- Iteration: while, sweep
-- Other control statements: next, stop, return
+- Scope: `public`, `use`
+- Conditional: `if`, `elsif`, `else`
+- Iteration: `while`, `sweep`
+- Other control statements: `next`, `stop`, `return`
 
 The `xpl` identifier, not being a reserved word, designates the [main function](Functions#main-function-and-program-execution).
 
