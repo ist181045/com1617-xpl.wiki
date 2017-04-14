@@ -27,7 +27,7 @@ Primitive expressions
 ---------------------
 
 See [Literal expressions](Lexical-Conventions#literals) and
-[function invocations](Functions#invocation), previsouly documented.
+[function invocations](Functions#invocation).
 
 ### Identifiers
 
