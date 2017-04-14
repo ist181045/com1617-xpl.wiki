@@ -34,7 +34,7 @@ See [Literal expressions](Lexical-Conventions#literals) and
 An identifier is an expression if it has been declared. An identifier can denote
 a variable or a constant.
 
-An identifier is the simplest case of a [*left-value*](Syntax#left-value). In
+An identifier is the simplest case of a [*left-value*](Syntax#left-values). In
 other words, it is an entity that can be used on the left side of an assignment.
 A function's return value is defined by a special *left-value* (also see
 definitions regarding a [function's body](Functions#body)).
