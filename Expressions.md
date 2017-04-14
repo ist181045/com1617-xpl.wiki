@@ -2,7 +2,7 @@ An expression is an algebraic representation of an amount: every expression has
 a type and returns a value.
 
 There are primitive expressions and expressions that are a result of the
-[evaluation of operators]().
+[evaluation of operators](Expressions#expressions-as-a-result-of-operator-evaluation).
 
 The table below shows the relative precedences of operators: it is the same for
 operators in the same line and the following lines have less priority than the
@@ -12,8 +12,8 @@ when explicitly indicated otherwise). Like C, boolean values are `0` (zero)
 
 |           Type | Operators     | Associativity   | Operands                  | Semantic |
 |---------------:|---------------|-----------------|---------------------------|----------|
-|        primary | **()[]**      | Non associative | -                         |          |
-|          unary | **+-?**       | Non associative | -                         |          |
+|        primary | **()[]**      | Non associative | -                         | [parenthesis](Expressions#parenthesis), [indexing](Expressions#indexing), [memory allocation](Expressions#memory-allocation) |
+|          unary | **+-?**       | Non associative | -                         | [identity and symmetry](Expressions#identity-and-symmetry), [*address of* expression](Expressions#address-of-expression)     |
 | multiplicative | **\*/%**      | Left            | Integers, reals           | C        |
 |       additive | **+-**        | Left            | Integers, reals, pointers | C        |
 |    comparative | **< > <= >=** | Left            | Integers, reals           | C        |
