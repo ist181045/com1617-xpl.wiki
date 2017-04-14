@@ -10,18 +10,18 @@ ones before. Most of the operators adhere to the C language's semantic (except
 when explicitly indicated otherwise). Like C, boolean values are `0` (zero)
 (false value), and different from zero (true value).
 
-|           Type | Operators     | Associativity   | Operands                  | Semantic |
-|---------------:|---------------|-----------------|---------------------------|----------|
-|        primary | **()[]**      | Non associative | -                         | [parenthesis](Expressions#parenthesis), [indexing](Expressions#indexing), [memory allocation](Expressions#memory-allocation) |
-|          unary | **+-?**       | Non associative | -                         | [identity and symmetry](Expressions#identity-and-symmetry), [*address of* expression](Expressions#address-of-expression)     |
-| multiplicative | **\*/%**      | Left            | Integers, reals           | C        |
-|       additive | **+-**        | Left            | Integers, reals, pointers | C        |
-|    comparative | **< > <= >=** | Left            | Integers, reals           | C        |
-|       equality | **== !=**     | Left            | Integers, reals, pointers | C        |
-|  logical *not* | **~**         | Non associative | Integers                  | C        |
-|  logical *and* | **&**         | Left            | Integers                  | C        |
-|   logical *or* | **\|**        | Left            | Integers                  | C        |
-|     assignment | **=**         | Right           | All types                 |          |
+|           Type | Operators     | Associativity   | Operands                  | Semantic                                                                                                                                                                                                             |
+|---------------:|---------------|-----------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|        primary | **()[]**      | Non associative | -                         | [parenthesis](Expressions#parenthesis), [indexing](Expressions#indexing), [memory allocation](Expressions#memory-allocation)                                                                                         |
+|          unary | **+-?**       | Non associative | -                         | [identity and symmetry](Expressions#identity-and-symmetry), [*address of* expression](Expressions#address-of-expression)                                                                                             |
+| multiplicative | **\*/%**      | Left            | Integers, reals           | C (% for integers only)                                                                                                                                                                                              |
+|       additive | **+-**        | Left            | Integers, reals, pointers | C (in case of pointers, the result is: (i) an offset; (ii) address difference. If memory isn't contiguous, the result is undefined.                                                                                  |
+|    comparative | **< > <= >=** | Left            | Integers, reals           | C                                                                                                                                                                                                                    |
+|       equality | **== !=**     | Left            | Integers, reals, pointers | C                                                                                                                                                                                                                    |
+|  logical *not* | **~**         | Non associative | Integers                  | C                                                                                                                                                                                                                    |
+|  logical *and* | **&**         | Left            | Integers                  | C: the 2nd argument is only evaluated if the 1st isn't false                                                                                                                                                         |
+|   logical *or* | **\|**        | Left            | Integers                  | C: the 2nd argument is only evaluated if the 1st isn't true                                                                                                                                                          |
+|     assignment | **=**         | Right           | All types                 | The rhs expression's value is stored in the memory position indicated by the *lvalue* (lhs operand). Integer values can be assigned to real *lvalues* (automatic conversion). In other cases, both types must match. |
 
 Primitive expressions
 ---------------------
